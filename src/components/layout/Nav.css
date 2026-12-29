@@ -1,0 +1,22 @@
+.nav { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); }
+.nav__bar { display: flex; align-items: center; gap: 24px; height: var(--nav-h); }
+.nav__brand { display: inline-flex; align-items: center; gap: 10px; margin-right: auto; font: 700 1.0625rem/1 var(--font-display); white-space: nowrap; }
+.nav__links { display: flex; gap: 4px; }
+.nav__links a { padding: 8px 12px; border-radius: var(--radius-sm); color: var(--text-2); font-size: 0.9375rem; font-weight: 500; transition: color 160ms, background-color 160ms; }
+.nav__links a:hover { color: var(--text); background: var(--surface-2); }
+.nav__links a[aria-current] { color: var(--salesforce); background: var(--salesforce-soft); }
+.nav__actions { display: flex; gap: 8px; }
+.icon-btn { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface); color: var(--text); font-size: 1.125rem; transition: color 160ms, border-color 160ms; }
+.icon-btn:hover { color: var(--salesforce); border-color: var(--salesforce); }
+.icon-btn svg { transition: transform 300ms var(--ease-out); }
+.icon-btn:hover svg { transform: scale(1.15); }
+.nav__progress { position: absolute; inset: auto 0 -1px; height: 2px; background: var(--accent); transform: scaleX(var(--progress, 0)); transform-origin: left; }
+.nav__toggle { display: none; }
+
+@media (max-width: 860px) {
+  .nav__toggle { display: grid; }
+  .nav__links { display: none; position: absolute; inset: 100% 0 auto; flex-direction: column; padding: 12px 20px 20px; background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: var(--shadow); }
+  .nav__links.is-open { display: flex; animation: menu 220ms var(--ease-out); }
+  @keyframes menu { from { opacity: 0; transform: translateY(-8px); } }
+  .nav__links a { padding: 12px; font-size: 1.0625rem; }
+}

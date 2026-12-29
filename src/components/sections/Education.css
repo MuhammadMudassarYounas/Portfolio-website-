@@ -1,0 +1,17 @@
+.edu { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 32px clamp(32px, 6vw, 80px); }
+.edu__group > h3 { padding-bottom: 12px; border-bottom: 2px solid var(--text); font-size: 1.125rem; }
+.edu li { padding-block: 18px; }
+.edu li + li { border-top: 1px solid var(--line); }
+.edu h4 { margin-bottom: 4px; font-size: 1.1875rem; line-height: 1.35; }
+.edu p { color: var(--text-2); }
+.certs { margin-top: 48px; }
+.certs > h3 { font-size: 1.375rem; }
+.certs ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 24px; margin-top: 20px; }
+.certs li, .certs li + li { padding: 0; border: 0; }
+.cert { display: block; height: 100%; overflow: hidden; background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); transition: border-color var(--fast), transform 300ms var(--ease-out), box-shadow 300ms; }
+.cert:hover { border-color: var(--salesforce); box-shadow: var(--shadow); transform: translateY(-6px); }
+.cert img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #fff; }
+.cert h4, .cert p { margin: 0; padding-inline: 16px; }
+.cert h4 { padding-top: 14px; font-size: 1.0625rem; }
+.cert p { padding-block: 4px 16px; }
+.certs ul { padding: 0; }

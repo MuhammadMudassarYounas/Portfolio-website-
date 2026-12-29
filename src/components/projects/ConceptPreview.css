@@ -1,0 +1,38 @@
+.preview { display: block; width: 100%; height: auto; font-family: var(--font-body); }
+.p-page { fill: var(--bg); }
+.p-bar, .p-card { fill: var(--surface); }
+.p-card, .p-field { stroke: var(--line); }
+.p-field { fill: var(--bg); }
+.p-line { fill: var(--line); }
+.p-rule { fill: none; stroke: var(--line); }
+.p-soft, .p-pill { fill: var(--salesforce-soft); }
+.p-track { fill: var(--salesforce); }
+.p-teal { fill: var(--fullstack); }
+.p-accent, .p-button, .p-pill.p-hot { fill: var(--accent); }
+.p-pill.p-plain { fill: var(--surface-2); }
+.p-map { fill: var(--surface-2); }
+.p-water { fill: var(--salesforce-soft); }
+.p-road { fill: none; stroke: var(--line); stroke-width: 3; }
+.p-route { fill: none; stroke: var(--salesforce); stroke-width: 3; stroke-linejoin: round; }
+.p-ring { fill: none; stroke-width: 13; }
+.p-ring-a { stroke: var(--salesforce); }
+.p-ring-b { stroke: var(--fullstack); }
+.p-ring-c { stroke: var(--accent); }
+.p-text { fill: var(--text-2); font-size: 9.5px; }
+.p-text.p-dark { fill: var(--text); }
+.p-text.p-on { fill: var(--salesforce); font-weight: 600; }
+.p-text.p-strong { fill: var(--text); font-size: 10.5px; font-weight: 600; }
+.p-text.p-title { fill: var(--text); font: 700 13px var(--font-display); }
+.p-text.p-number { fill: var(--text); font: 700 19px var(--font-display); }
+.p-pill-text { fill: var(--salesforce); font-size: 8.5px; font-weight: 600; }
+.p-pill-text.p-plain { fill: var(--text-2); }
+.p-pill-text.p-hot, .p-button-text { fill: var(--on-accent); }
+.p-button-text { font-size: 9.5px; font-weight: 600; }
+.p-pin-text { fill: var(--on-track); }
+.p-pin { font-size: 12px; font-weight: 700; }
+
+/* On small screens the wide board scrolls sideways inside its own frame. */
+.dispatch { grid-column: 1 / -1; min-width: 0; margin: 0; border-top: 1px solid var(--line); }
+.dispatch__scroll { overflow-x: auto; }
+.dispatch figcaption { padding: 12px clamp(20px, 3.5vw, 40px); border-top: 1px solid var(--line); color: var(--text-2); font-size: 0.875rem; }
+.preview--dispatch { min-width: 760px; }

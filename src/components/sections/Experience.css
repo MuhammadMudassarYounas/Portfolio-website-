@@ -1,0 +1,23 @@
+.job { position: relative; display: grid; grid-template-columns: 240px 1fr; gap: 24px 72px; padding-bottom: 56px; }
+.job:last-child { padding-bottom: 0; }
+/* The rail sits between the columns; its colored part grows as you scroll. */
+.timeline { position: relative; }
+.timeline::before, .timeline__fill { content: ""; position: absolute; left: 275px; top: 8px; bottom: 0; width: 2px; background: var(--line); }
+.timeline__fill { background: linear-gradient(var(--salesforce) 60%, var(--fullstack)); transform: scaleY(var(--progress, 0)); transform-origin: top; }
+.job::after { content: ""; position: absolute; left: 268px; top: 8px; width: 16px; height: 16px; border: 3px solid var(--track); border-radius: 50%; background: var(--surface); }
+.job.is-in::after { animation: marker 600ms var(--ease-out) 200ms backwards; }
+.job[data-current]::after { border-color: var(--accent); background: var(--accent); }
+@keyframes marker { from { transform: scale(0); } }
+.job h3 { transition: color var(--fast); }
+.job:hover h3 { color: var(--track); }
+.job__meta { display: grid; gap: 6px; align-content: start; justify-items: start; }
+.job__meta h3 { font-size: 1.5rem; }
+.job__meta p { color: var(--text-2); font-weight: 500; }
+.job__body h4 { font-size: 1.1875rem; line-height: 1.5; }
+.job__body > p { margin-top: 4px; color: var(--text-2); }
+.job__body .checks { margin-block: 16px 20px; max-width: 62ch; }
+@media (max-width: 820px) {
+  .job { grid-template-columns: 1fr; gap: 14px; padding-left: 36px; padding-bottom: 44px; }
+  .timeline::before, .timeline__fill { left: 7px; }
+  .job::after { left: 0; }
+}

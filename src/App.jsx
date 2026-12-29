@@ -1,28 +1,30 @@
-import "./App.css"
-import About from "./components/About/About"
-import Contact from "./components/contact/contact"
-import Experience from "./components/experience/Experience"
-import Footer from "./components/footer/footer"
-import Header from "./components/header/header"
-import Nav from "./components/nav/nav"
-import Portfolio from "./components/portfolio/portfolio"
-import Services from "./components/services/serviecs"
-import Testimonials from "./components/testimonials/Testimonials"
+import Footer from "./components/layout/Footer";
+import Nav from "./components/layout/Nav";
+import About from "./components/sections/About";
+import Contact from "./components/sections/Contact";
+import Education from "./components/sections/Education";
+import Experience from "./components/sections/Experience";
+import Hero from "./components/sections/Hero";
+import Projects from "./components/sections/Projects";
+import Skills from "./components/sections/Skills";
+import Testimonials from "./components/sections/Testimonials";
 
-const App = () => {
-  return (
-    <div className="App">
-      <Nav />
-      <Header />
+const App = () => (
+  <>
+    <a className="skip-link" href="#main">Skip to content</a>
+    <Nav />
+    <main id="main">
+      <Hero />
       <About />
+      <Skills />
       <Experience />
-      <Services />
-      <Portfolio />
+      <Projects />
+      <Education />
       <Testimonials />
       <Contact />
-      <Footer />
-    </div>
-  )
-}
+    </main>
+    <Footer />
+  </>
+);
 
-export default App
+export default App;

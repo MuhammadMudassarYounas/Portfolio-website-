@@ -1,0 +1,10 @@
+.footer { background: var(--surface); border-top: 1px solid var(--line); padding-block: 48px 32px; color: var(--text-2); }
+.footer__inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 28px 48px; }
+.footer__name { color: var(--text); font: 700 1.125rem/1.4 var(--font-display); }
+.footer__roles { font-size: 0.9375rem; }
+.footer__links { display: flex; flex-wrap: wrap; gap: 4px 20px; align-items: center; font-size: 0.9375rem; }
+.footer__links a { padding-block: 6px; }
+.footer__links a { transition: color var(--fast); }
+.footer__links a:hover { color: var(--salesforce); }
+.footer__base { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 24px; border-top: 1px solid var(--line); font-size: 0.875rem; }
+.footer__socials { display: flex; gap: 8px; }

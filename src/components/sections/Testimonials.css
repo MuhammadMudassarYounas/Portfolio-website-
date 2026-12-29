@@ -1,0 +1,6 @@
+.quotes { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 24px; }
+.quotes figure { display: flex; flex-direction: column; justify-content: space-between; gap: 20px; padding: 24px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); }
+.quotes figcaption { display: flex; align-items: center; gap: 12px; }
+.quotes img { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; }
+.quotes span { display: block; color: var(--text-2); font-size: 0.875rem; }
+.quotes .quotes__initial { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--salesforce-soft); color: var(--salesforce); font: 700 1.125rem var(--font-display); }

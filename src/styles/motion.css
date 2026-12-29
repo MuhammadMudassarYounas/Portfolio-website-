@@ -1,0 +1,22 @@
+/* All shared motion. Only opacity and transforms move, so nothing shifts the layout. */
+.reveal:not(.is-in) { opacity: 0; }
+.reveal.is-in { animation: rise var(--slow) var(--ease-out) backwards; animation-delay: calc(var(--i, 0) * 80ms); }
+.enter { animation: rise var(--slow) var(--ease-out) backwards; animation-delay: calc(var(--i, 0) * 90ms); }
+
+@keyframes rise { from { opacity: 0; transform: translateY(28px); } }
+@keyframes slide-in { from { opacity: 0; transform: translateX(-16px); } }
+
+/* Soft light that follows the pointer across a card (see hooks/trackPointer.js). */
+.spotlight { position: relative; }
+.spotlight::after {
+  content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none;
+  background: radial-gradient(360px circle at var(--mx, 50%) var(--my, 50%), var(--track, var(--salesforce)), transparent 70%);
+  opacity: 0; transition: opacity 300ms;
+}
+@media (hover: hover) { .spotlight:hover::after { opacity: 0.1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .reveal:not(.is-in) { opacity: 1; }
+}

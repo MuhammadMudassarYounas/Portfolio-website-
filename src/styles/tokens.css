@@ -1,0 +1,59 @@
+/* Color system
+   accent      amber: the main action and "current" markers only
+   salesforce  blue: primary brand color, links, Salesforce work
+   fullstack   teal: secondary brand color, full-stack work
+   Everything else is a navy-tinted neutral. */
+:root {
+  --bg: #0a1020;
+  --surface: #121a2f;
+  --surface-2: #1c2744;
+  --line: #2a3657;
+  --field-line: #6f7fa6;
+  --text: #eef2fb;
+  --text-2: #a9b5cf;
+  --accent: #ffb84d;
+  --accent-hover: #ffc976;
+  --on-accent: #1a1204;
+  --salesforce: #82a9ff;
+  --salesforce-soft: #1a2a55;
+  --fullstack: #45d6b7;
+  --fullstack-soft: #10383c;
+  --on-track: #0a1020;
+  --error: #ffb0a8;
+  --shadow: 0 24px 48px -24px rgb(0 0 0 / 70%);
+
+  --font-display: "Schibsted Grotesk", "Segoe UI", system-ui, sans-serif;
+  --font-body: "Public Sans", "Segoe UI", system-ui, sans-serif;
+  --radius: 14px;
+  --radius-sm: 8px;
+  --nav-h: 68px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --fast: 180ms;
+  --slow: 750ms;
+  color-scheme: dark;
+}
+
+:root[data-theme="light"] {
+  --bg: #f5f7fc;
+  --surface: #ffffff;
+  --surface-2: #e8edf8;
+  --line: #d5ddee;
+  --field-line: #7482a3;
+  --text: #0d1730;
+  --text-2: #4a5775;
+  --accent: #ffb02e;
+  --accent-hover: #f7a010;
+  --on-accent: #1a1204;
+  --salesforce: #2450d8;
+  --salesforce-soft: #e0e8ff;
+  --fullstack: #0a7565;
+  --fullstack-soft: #d8f2ec;
+  --on-track: #ffffff;
+  --error: #b3261e;
+  --shadow: 0 24px 48px -28px rgb(13 23 48 / 35%);
+  color-scheme: light;
+}
+
+[data-track="salesforce"] { --track: var(--salesforce); --track-soft: var(--salesforce-soft); }
+[data-track="fullstack"] { --track: var(--fullstack); --track-soft: var(--fullstack-soft); }
