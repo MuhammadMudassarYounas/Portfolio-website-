@@ -1,6 +1,7 @@
 import { FiArrowRight, FiDownload } from "react-icons/fi";
 import { experience } from "../../data/experience";
 import { profile } from "../../data/profile";
+import BookCallButton from "../booking/BookCallButton";
 import StagePath from "../ui/StagePath";
 import "./Hero.css";
 
@@ -26,8 +27,9 @@ const Hero = () => (
         </p>
         <p className="hero__intro enter" style={{ "--i": 4 }}>{profile.intro}</p>
         <div className="hero__actions enter" style={{ "--i": 5 }}>
-          <a className="btn btn--primary" href="#contact">Contact me <FiArrowRight className="nudge" aria-hidden="true" /></a>
-          <a className="btn" href={profile.resume} download><FiDownload aria-hidden="true" /> Download resume</a>
+          <BookCallButton primary />
+          <a className="btn" href="#projects">View my work <FiArrowRight className="nudge" aria-hidden="true" /></a>
+          <a className="btn" href={profile.resume} download><FiDownload aria-hidden="true" /> Resume</a>
         </div>
       </div>
 

@@ -22,6 +22,8 @@ All text lives in `src/data/`. The components read from it.
 | `experience.js` | Companies, positions, durations, responsibilities |
 | `projects.js` | Projects, categories, links, screenshots, CRM concepts |
 | `education.js` | Education, leadership, certifications |
+| `highlights.js` | Number strip, working practices, process steps |
+| `booking.js` | Booking hours, or a link to your own Cal.com page |
 | `testimonials.js` | Testimonials; each one appears once its quote is filled in |
 
 - **Certifications** appear on the site once `certifications` in `education.js` has an entry. Pictures go in `public/images/certificates/`.

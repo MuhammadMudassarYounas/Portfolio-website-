@@ -1,0 +1,49 @@
+.booking { width: min(1000px, 100% - 32px); max-height: calc(100dvh - 32px); margin: auto; overflow: auto; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--text); box-shadow: var(--shadow); animation: rise 350ms var(--ease-out); }
+.booking::backdrop { background: rgb(4 8 18 / 72%); }
+.booking__grid { position: relative; display: grid; grid-template-columns: 220px 1fr 250px; min-height: 470px; }
+.booking__close { position: absolute; top: 12px; right: 12px; z-index: 1; }
+.booking__info { padding: 28px 24px; border-right: 1px solid var(--line); }
+.booking__info img { width: 56px; height: 56px; border-radius: 50%; object-fit: cover; object-position: top; }
+.booking__info > p { margin-top: 14px; color: var(--text-2); line-height: 1.4; }
+.booking__info h2 { margin-top: 4px; font-size: 1.5rem; }
+.booking__info ul { display: grid; gap: 10px; margin-top: 20px; color: var(--text-2); font-size: 0.9375rem; }
+.booking__info li { display: flex; align-items: center; gap: 10px; overflow-wrap: anywhere; }
+.booking__info svg { flex: none; color: var(--salesforce); }
+.booking__calendar { padding: 28px 24px; }
+.booking__month { display: flex; align-items: center; gap: 8px; margin-bottom: 16px; }
+.booking__month h3 { margin-right: auto; font-size: 1.1875rem; }
+.booking .icon-btn:disabled { opacity: 0.35; cursor: default; }
+.booking__days { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+.booking__days span { padding-block: 6px; color: var(--text-2); font-size: 0.8125rem; text-align: center; }
+.booking__days button { aspect-ratio: 1; min-height: 40px; border: 1px solid transparent; border-radius: var(--radius-sm); background: var(--salesforce-soft); color: var(--salesforce); font-weight: 600; transition: background-color var(--fast), border-color var(--fast); }
+.booking__days button:hover:enabled { border-color: var(--salesforce); }
+.booking__days button:disabled { background: none; color: var(--text-2); opacity: 0.55; font-weight: 400; cursor: default; }
+.booking__days button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+.booking__side { padding: 28px 24px 24px; border-left: 1px solid var(--line); }
+.booking__side h3 { min-height: 32px; padding-right: 44px; font-size: 1.0625rem; line-height: 1.4; }
+.booking__hint { padding-right: 44px; color: var(--text-2); }
+.booking__slots { display: grid; gap: 8px; max-height: 370px; margin-top: 12px; padding: 4px; overflow: auto; }
+.booking__slots button { min-height: 44px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--bg); font-weight: 600; transition: border-color var(--fast), color var(--fast); }
+.booking__slots button:hover { border-color: var(--salesforce); color: var(--salesforce); }
+.booking__form { display: grid; gap: 12px; }
+.booking__form .text-link { justify-self: start; border: 0; background: none; }
+.booking__error { color: var(--error); font-size: 0.9375rem; overflow-wrap: anywhere; }
+.booking__error a { text-decoration: underline; }
+.booking__done { grid-column: span 2; display: grid; align-content: center; justify-items: center; gap: 10px; padding: 48px 24px; text-align: center; }
+.booking__done svg { font-size: 2.75rem; color: var(--fullstack); }
+.booking__done h3 { font-size: 1.5rem; }
+.booking__done p { color: var(--text-2); }
+.booking__done .btn { margin-top: 12px; }
+@media (max-width: 880px) {
+  .booking__grid { grid-template-columns: 1fr; }
+  .booking__info { padding: 20px 20px 16px; border-right: 0; border-bottom: 1px solid var(--line); }
+  .booking__info img { display: none; }
+  .booking__info > p { margin-top: 0; padding-right: 48px; }
+  .booking__info ul { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 10px; }
+  .booking__calendar, .booking__side { padding: 20px; }
+  .booking__side { border-left: 0; border-top: 1px solid var(--line); }
+  .booking__side h3, .booking__hint { padding-right: 0; }
+  .booking__slots { grid-template-columns: 1fr 1fr; max-height: none; }
+  .booking__days button { aspect-ratio: auto; height: 42px; }
+  .booking__done { grid-column: auto; }
+}

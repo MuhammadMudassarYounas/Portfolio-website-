@@ -2,6 +2,7 @@ import emailjs from "emailjs-com";
 import { useRef, useState } from "react";
 import { FiSend } from "react-icons/fi";
 import { profile, socials } from "../../data/profile";
+import BookCallButton from "../booking/BookCallButton";
 import Reveal from "../ui/Reveal";
 import Section from "../ui/Section";
 import SocialIcon from "../ui/SocialIcon";
@@ -33,7 +34,8 @@ const Contact = () => {
   return (
     <Section id="contact" title="Get in touch" lead="Hiring for a Salesforce or full-stack role, or have a project to discuss? Send me a message.">
       <div className="contact">
-        <Reveal as="ul" className="contact__options">
+        <Reveal>
+        <ul className="contact__options">
           {socials.map(({ id, label, value, url }) => (
             <li key={id}>
               <a href={url} target="_blank" rel="noreferrer">
@@ -42,6 +44,8 @@ const Contact = () => {
               </a>
             </li>
           ))}
+        </ul>
+        <BookCallButton />
         </Reveal>
 
         <Reveal index={1}>
